@@ -15,6 +15,18 @@
         "links": []
       },
       {
+        "label": "Links",
+        "value": "",
+        "tags": [
+        ],
+        "links": [
+          {
+            "label": "Install in App Store",
+            "href": "https://apps.apple.com/id/app/side-b/id6824491020"
+          }
+        ]
+      },
+      {
         "label": "Contribution",
         "value": "Developed the idea, researched the problem, designed the product, managed a Kanban board, and coded the iOS app.",
         "tags": [],
@@ -29,7 +41,8 @@
           "Apple Foundation Models",
           "Kanban"
         ],
-        "links": []
+        "links": [
+        ]
       }
     ],
     "related": [
@@ -59,6 +72,55 @@
       }
     ]
   },
+  "astrofeast": {
+    "title": "AstroFeast: Cooking Odyssey",
+    "description": "A space cooking odyssey game with hand gesture based interaction.",
+    "metadata": [
+      {
+        "label": "Project",
+        "value": "iOS cooking adventure game",
+        "tags": [],
+        "links": []
+      },
+      {
+        "label": "Role",
+        "value": "UI/UX Designer",
+        "tags": [],
+        "links": []
+      },
+      {
+        "label": "Links",
+        "value": "",
+        "tags": [],
+        "links": [
+          {
+            "label": "Install in App Store",
+            "href": "https://apps.apple.com/id/app/astrofeast-cooking-odyssey/id6802669920"
+          }
+        ]
+      },
+      {
+        "label": "Focus",
+        "value": "Gameplay flows, intuitive interfaces, exploration, and cooking interactions",
+        "tags": [],
+        "links": []
+      }
+    ],
+    "related": [
+      {
+        "slug": "rawrndry",
+        "title": "Rawrndry",
+        "description": "A prehistoric laundry simulation game built around satisfying, hands-on interactions.",
+        "tags": ["Game UI/UX • Project Management"]
+      },
+      {
+        "slug": "bside",
+        "title": "B-Side",
+        "description": "An iOS app that organizes screenshots by why they were saved and helps people rediscover them.",
+        "tags": ["Product Design • iOS Development"]
+      }
+    ]
+  },
   "rawrndry": {
     "title": "Rawrndry",
     "metadata": [
@@ -73,6 +135,17 @@
         "value": "UI/UX Designer & Project Manager",
         "tags": [],
         "links": []
+      },
+      {
+        "label": "Links",
+        "value": "",
+        "tags": [],
+        "links": [
+          {
+            "label": "Install in App Store",
+            "href": "https://apps.apple.com/id/app/rawrndry/id6789051150"
+          }
+        ]
       },
       {
         "label": "Project",
@@ -114,6 +187,72 @@
       }
     ]
   },
+    "rawrndry": {
+    "title": "Rawrndry",
+    "metadata": [
+      {
+        "label": "Team",
+        "value": "5 Members",
+        "tags": [],
+        "links": []
+      },
+      {
+        "label": "Role",
+        "value": "UI/UX Designer & Project Manager",
+        "tags": [],
+        "links": []
+      },
+      {
+        "label": "Links",
+        "value": "",
+        "tags": [],
+        "links": [
+          {
+            "label": "Install in App Store",
+            "href": "https://apps.apple.com/id/app/rawrndry/id6789051150"
+          }
+        ]
+      },
+      {
+        "label": "Project",
+        "value": "Casual simulation game",
+        "tags": [],
+        "links": []
+      },
+      {
+        "label": "Focus",
+        "value": "Hands-on laundry interactions, visible progress, and playful guidance",
+        "tags": [],
+        "links": []
+      }
+    ],
+    "related": [
+      {
+        "slug": "astrofeast",
+        "title": "AstroFeast: A Cooking Odyssey",
+        "description": "A space cooking odyssey game with hand gesture based interaction.",
+        "tags": [
+          "Game UI/UX Designer"
+        ]
+      },
+      {
+        "slug": "lyzmid",
+        "title": "LYZMID",
+        "description": "A multilingual personality analysis platform built with WordPress.",
+        "tags": [
+          "WordPress • UI/UX"
+        ]
+      },
+      {
+        "slug": "eloka",
+        "title": "Eloka",
+        "description": "Eco-tourism application encouraging sustainable travel experiences.",
+        "tags": [
+          "Mobile App • UI/UX"
+        ]
+      }
+    ]
+  },
   "bloom": {
     "title": "Bloom",
     "metadata": [
@@ -128,6 +267,17 @@
         "value": "Product Designer & AI-Assisted Development",
         "tags": [],
         "links": []
+      },
+      {
+        "label": "Links",
+        "value": "",
+        "tags": [],
+        "links": [
+          {
+            "label": "View Prototype",
+            "href": "https://bloom-postpartum-well-being.berrry.app"
+          }
+        ]
       },
       {
         "label": "Contribution",
@@ -145,17 +295,6 @@
           "Design Thinking"
         ],
         "links": []
-      },
-      {
-        "label": "Links",
-        "value": "",
-        "tags": [],
-        "links": [
-          {
-            "label": "View Prototype",
-            "href": "https://bloom-postpartum-well-being.berrry.app"
-          }
-        ]
       }
     ],
     "related": [
@@ -182,6 +321,7 @@
         "tags": [
           "Product Design • iOS Development"
         ]
+
       }
     ],
     "source": "bloom.html"

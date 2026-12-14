@@ -9,6 +9,24 @@
     "image": "/image/bside/bside-banner.png"
   },
   {
+    "slug": "rawrndry",
+    "title": "Rawrndry",
+    "category": "Product design",
+    "label": "Game UI/UX • Project Management",
+    "description": "A prehistoric laundry simulation game built around satisfying, hands-on interactions.",
+    "image": "/image/rawrndry/rawrndry_banner.png",
+    "type": "iOS Game"
+  },
+  {
+    "slug": "astrofeast",
+    "title": "AstroFeast: Cooking Odyssey",
+    "category": "Product design",
+    "label": "Game UI/UX",
+    "description": "A space cooking odyssey game with hand gesture based interaction.",
+    "image": "dist/image/astrofeast/cover.png",
+    "type": "iOS Game"
+  },
+  {
     "slug": "grow-academy",
     "title": "Grow Academy",
     "category": "UI/UX Design",
@@ -16,6 +34,15 @@
     "description": "A clearer path from a first rental to a growing business. A landing-page design concept for short-term rental education.",
     "image": "/image/grow-academy/grow-academy-portfolio-1400x800.png",
     "type": "Landing Page"
+  },
+  {
+    "slug": "bloom",
+    "title": "Bloom",
+    "category": "Product design",
+    "label": "Web App • UI/UX",
+    "description": "A postpartum mental health platform that provides resources and support for new mothers.",
+    "image": "/image/bloom/bloom-banner.png",
+    "type": "Web App"
   },
   {
     "slug": "kiddly",
@@ -34,24 +61,6 @@
     "label": "Web App • UI/UX",
     "description": "A case-data entry concept that brings intake notes, conditional fields, and structured information into one focused workspace.",
     "image": "/image/formly/formly-cover-1400x800.png"
-  },
-  {
-    "slug": "rawrndry",
-    "title": "Rawrndry",
-    "category": "Product design",
-    "label": "Game UI/UX • Project Management",
-    "description": "A prehistoric laundry simulation game built around satisfying, hands-on interactions.",
-    "image": "/image/rawrndry/rawrndry_banner.png",
-    "type": "iOS Game"
-  },
-  {
-    "slug": "bloom",
-    "title": "Bloom",
-    "category": "Product design",
-    "label": "Web App • UI/UX",
-    "description": "A postpartum mental health platform that provides resources and support for new mothers.",
-    "image": "/image/bloom/bloom-banner.png",
-    "type": "Web App"
   },
   {
     "slug": "lyzmid",
