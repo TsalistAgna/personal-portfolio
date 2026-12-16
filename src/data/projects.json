@@ -23,7 +23,7 @@
     "category": "Product design",
     "label": "Game UI/UX",
     "description": "A space cooking odyssey game with hand gesture based interaction.",
-    "image": "/public/image/astrofeast/cover.png",
+    "image": "/image/astrofeast/cover.png",
     "type": "iOS Game"
   },
   {
